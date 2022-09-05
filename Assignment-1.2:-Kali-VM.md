@@ -1,1 +1,2 @@
-KALI
+* In this lab I set up the Kali VM that will be used for the majority of the course. I configured my system for remote access through Chrome Remote Desktop so I don't have to login through ViewPortal everytime to access the machine. 
+* Next I accessed the target nextwork of 10.0.5.0 using Wireguard.
