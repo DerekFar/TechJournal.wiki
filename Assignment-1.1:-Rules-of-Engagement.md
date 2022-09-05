@@ -1,1 +1,1 @@
-yoo
+* In this lab I reviewed a 16 page document from NASA titled "Procedures for IT Security Penetration Testing and Rules of Engagement" which is NASA's SOP for penetration testing. I then answered a few questions regarding the SOPs. 
