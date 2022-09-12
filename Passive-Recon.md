@@ -6,4 +6,9 @@
 * The web is always hiding something like compromised passwords, confidential data, passive recon is how the pros start. 
 
 ### Tools
-So far the only tools I have used are Chrome RDP and viewportal which both were used to access the Kali VM. 
+There are many tools that are useful for passive recon
+* whois
+* dns records 
+* Google site: filetype: etc 
+* Netcraft which shows network infromation, certificate info, hosting history
+* Spiderfoot has a ton of useful artifacts. A short list includes open TCP ports, email addresses, HTTP headers, software used, IPs, physical locations
