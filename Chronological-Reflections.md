@@ -1,5 +1,8 @@
 ## [Activity 3.1 - DNS Enumeration](https://github.com/DerekFar/TechJournal/wiki/Class-Activity-3.1---DNS-Enumeration) Reflection
 
+This class activity took a lot of time to get going mostly due to the [updated port scanner script](https://github.com/DerekFar/TechJournal/blob/master/portscanner2.sh) we had to write. My bash skills are not very great so its takes me awhile to get a hang of how the language works. The biggest struggle was getting the loop to work to run through hosts 1 through 254. It ended up being much easier in the end but its something I know how to do now! 
+
+
 ## [Lab 2.2 - Port Scanning 2](https://github.com/DerekFar/TechJournal/wiki/Lab-2.2--Port-Scanning-2) Reflection 
 
 I had a little trouble downloading Remmina because I thought it would be a simple sudo apt install command but it wasn't. I needed to go to the official site and check the Ubuntu instructions:
