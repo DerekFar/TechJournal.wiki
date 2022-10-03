@@ -1,1 +1,1 @@
-Placehold
+Cewl is a custom wordlist generator that comes pre-installed with Kali which crawls websites and creates a custom wordlist from the specified URL. 
