@@ -1,3 +1,6 @@
+## [Lab 5.1: Password Guessing](https://github.com/DerekFar/TechJournal/wiki/Lab-5.1:-Password-Guessing) Reflection
+
+
 ## [Activity 4.1 Exploiting Cupcake](https://github.com/DerekFar/TechJournal/wiki/Activity-4.1---Exploiting-Cupcake) Reflection
 I found this activity to be very enjoyable because it is something I have never done before. I have never exploited or even looked for vulnerabilities in a system before so it was interesting to see how it is done. Now clearly this system was pretty easy to infiltrate but it was a nice exercise to get my feet wet in what this class has to offer. Searchsploit was a useful tool to narrow down the different types of attacks possible however if I did this by myself I would find it extremely difficult to know which exploits are possible and how to use them. I know you look for a local exploit but can you choose any one that is local? Will they all work in the same way as the 'Dirty COW' one we used?  
 ## [Activity 3.1 - DNS Enumeration](https://github.com/DerekFar/TechJournal/wiki/Class-Activity-3.1---DNS-Enumeration) Reflection
