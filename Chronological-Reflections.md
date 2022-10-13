@@ -1,3 +1,5 @@
+## [Lab 6.1 Password Cracking Linux](https://github.com/DerekFar/TechJournal/wiki/Lab-6.1-Password-Cracking---Linux) Reflection 
+Reflect on this lab and any challenges or areas you are not clear on.  What do you think about password generators and managers now?
 ## [Lab 5.1: Password Guessing](https://github.com/DerekFar/TechJournal/wiki/Lab-5.1:-Password-Guessing) Reflection
 First off, it took me a long time to get the SSH passwords. My biggest issue with the SSH passwords was that I had the thread count set to 4 for hours which made it take 30-40 minutes just to test 3-4 different mangled words. I finally figured out to up this to 64 so it would only take a fraction of the time which was super nice because I was getting frustrated and having no luck in getting the passwords and it was demotivating to having to wait 30 minutes to try a new set of passwords just for none of them to work! 
 
