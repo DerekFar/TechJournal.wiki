@@ -9,4 +9,14 @@ Risk assessment and mitigation deal with identifying, assessing, and reducing th
 
 Asset identification involves identifying both types of assets and determining asset value.
 
-Risk Analysis identify the critical risks that pose a security threat to your company,
+Risk Analysis identify the critical risks that pose a security threat to your company
+
+Risk Likelihood and Impact - rate your organization's various risks according to their likelihood of occurrence and their potential impact
+
+Risk Control Assessment - assessing the efficacy of current and future risk controls, accounting for confidentiality, integrity, availability and safety of information security are paramount to assess. 
+
+Types of disasters
+1. Environmental - natural disasters 
+2. Person-Made - deleted file, spilled coffee on server etc
+3. Network & Hacking Attacks - cyber theft
+4. Viruses - perform malicious activities on networks, servers, PCs
