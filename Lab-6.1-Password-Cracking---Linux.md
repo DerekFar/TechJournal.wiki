@@ -7,6 +7,7 @@ smithj:$hashnumber$password:1304:0:9999:7:::
 smithj -- username
 
 hashnumber -- will always be between two $ signs and will signal to the user which encryption method is being used.
+
 $1$ -- MD5 
 
 $2$ -- Blowfish 
