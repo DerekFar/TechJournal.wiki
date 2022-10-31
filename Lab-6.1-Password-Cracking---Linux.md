@@ -1,7 +1,3 @@
-
-
-•	Make sure to understand how the algorithm within the shadow file relates with the flags you may need to pass to the program.Find a good reference that relates the code in the shadow file ($6$ or other) to the algorithm.  Link to that.
-
 To grab password hashes on unix systems the password hashes are stored in the /etc/shadow location. You can use cat to read the /etc/shadow location and save those to a file. Also cat the /etc/passwd file and save to a file which will be saved for later.
 
 Below is what the format of a shadow file hash looks like
