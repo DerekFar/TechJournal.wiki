@@ -1,4 +1,14 @@
-## [Lab 7.1 Exploiting Pippin]() Reflection
+## [Assignment F.1 Home Pentesting Lab](https://github.com/DerekFar/TechJournal/wiki/Assignment-F.1---Home-Pentesting-Lab) Reflection
+This assignment wasnt too difficult as it was mostly following the video guides provided. Milestones 1 to 3 went extremely smooth, milestone 4 did have some bumps in the road but it wasnt terrible. Wireguard was the first issue I encountered because the command "generate wireguard default-keypair" as shown in the video didnt work for me. I had to use the command "generate pki wireguard key-pair" as the other command was deprecated. Also in the video the command "set interfaces wireguard wg0 private-key default" was used which wireguard also didnt like. I had to slightly change the sytnax by removing the default value and replacing it with the whole private key value. 
+
+This article was very helpful in fixing those wireguard issues https://forum.vyos.io/t/missing-generate-wireguard-default-keypair-command/7679/2
+
+The rest of the wireguard setup was fine after that. The SSH did give me a little bit of a struggle first off because I forgot that my cupcake machine was turned off so of course I couldnt ssh into a machine that wasnt on. I had to use the following command to ssh because the version of OpenSSH included in 16.04 disables ssh-dss which made it necessary for me to add the additional syntax so I could negotiate with the host. 
+```bash
+ssh -oHostKeyAlgorithms=+ssh-dss  root@10.0.5.50
+```
+This was a great article in helping me figure that out: https://askubuntu.com/questions/836048/ssh-returns-no-matching-host-key-type-found-their-offer-ssh-dss
+## [Lab 7.1 Exploiting Pippin](https://github.com/DerekFar/TechJournal/wiki/Lab-7.1-Exploiting-Pippin) Reflection
 Pippin's system administrators made many mistakes on the security of their systems. The first issue is having three potential attack points by having 3 open ports, ftp, apache & ssh. They should consider closing these ports if they are not being used so attackers dont have many entry points. The biggest mistake in my opinion was that within the LocalSettings.php their was a password for the database which was the SAME password used by the peregrin.took account. This password gave me easy remote access into the system. They need to change these passwords and ensure they are NOT the same! Another mistake was having the ftp server simply be anonymous and not requiring a password which made it very easy for a harmful actor to put malicious files on the server. Finally they should ensure to use password generators to make it very difficult to crack passwords, at the minimum make sure the passwords are not in common wordlists like rockyou.txt.   
 
 I needed help with finding out the peregrin.took account password through using the hint because I didnt think of looking in the LocalSettings.php for a password. That is something I wont forget. I also struggled to get the final hascat command working because the resource in the lab host was down but I was able to eventually crack the password! 
