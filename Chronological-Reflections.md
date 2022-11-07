@@ -1,3 +1,4 @@
+## [Lab 8.1 Weevely](https://github.com/DerekFar/TechJournal/wiki/Lab-8.1---Weevely) Reflection
 ## [Assignment F.1 Home Pentesting Lab](https://github.com/DerekFar/TechJournal/wiki/Assignment-F.1---Home-Pentesting-Lab) Reflection
 This assignment wasnt too difficult as it was mostly following the video guides provided. Milestones 1 to 3 went extremely smooth, milestone 4 did have some bumps in the road but it wasnt terrible. Wireguard was the first issue I encountered because the command "generate wireguard default-keypair" as shown in the video didnt work for me. I had to use the command "generate pki wireguard key-pair" as the other command was deprecated. Also in the video the command "set interfaces wireguard wg0 private-key default" was used which wireguard also didnt like. I had to slightly change the sytnax by removing the default value and replacing it with the whole private key value. 
 
