@@ -1,3 +1,6 @@
+## [Lab 9.2 - Exploiting Gloin](https://github.com/DerekFar/TechJournal/wiki/Lab-9.2---Exploiting-Gloin) Reflection
+
+What gave you trouble with this Target? What did you need assistance with? How might the vulnerabilities be mitigated by the systems administrator and developer?
 ## [Lab 8.2 Reverse Shells](https://github.com/DerekFar/TechJournal/wiki/8.2-Reverse-Shell) Reflection
 The toughest part of this lab was deliverable 2 where we had to leverage an uploaded webshell or reverse shell on pippen to run a similar command to connect back to a listener. I struggled with uploading the file using ftp because I had forgot to change directories to upload so it wasnt letting me upload my script at first. After that everything went smoothly. I would like to experiment with more reverse shells in the future especially with the ones I found on this github cheat sheet which look very helpful. https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Reverse%20Shell%20Cheatsheet.md 
 ## [Lab 8.1 Weevely](https://github.com/DerekFar/TechJournal/wiki/Lab-8.1---Weevely) Reflection
